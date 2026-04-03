@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora&family=Roboto');
+@import url("components/butt.css");
+@import url("components/banner.css");
+@import url("components/container.css");
+@import url("components/flex-box.css");
+@import url("components/news.css");
+@import url("components/img.css");
+@import url("components/border.css");
+
+
+body {
+	font-family: "Lora", serif;
+	font-size: 18px;
+	text-justify: center;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	margin: auto;
+}
+
+.menu {
+	 justify-content: center;
+}
+
+
+h1, h2, h3, h4{
+	font-family: "Roboto", sans-serif;
+	font-weight: bold;
+}
+
+a{
+	text-decoration: line;
+	font-family: "Roboto", sans-serif;
+}
+
+#big {
+	width: 80%;
+	margin: auto;
+	height: 100%;
+  background: rgba(255, 255, 255, 0.7);
+  overflow-y: auto;
+}
+
+.articles {
+	flex: 2;
+	background-color: white;
+}
+
+.text-location {
+	justify-items: left;
+}
+
+@media (max-width: 960px) {
+	.container {
+		width: 700px;
+	}
+}
+
+@media (max-width: 750px) {
+	.container {
+		width: 500px;
+	}
+}
+
+@media (max-width: 550px) {
+	.container {
+		width: 300px;
+	}
+}

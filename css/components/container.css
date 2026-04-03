@@ -1,0 +1,31 @@
+
+.container div {
+	margin: 30px;
+}
+
+.container div.menu a {
+	padding: 15px 10px;
+	border-block-color: white;
+  border-style: solid;
+  border-width: 1px;
+  text-decoration: none;
+  background-color: #3984c8;
+}
+
+.container div.menu a:hover {
+	background-color: #cee1f4;
+	color: #f00;
+}
+
+.container .news div {
+	margin: 10px;
+}
+
+.container div .article-ans {
+	border-style: solid;
+  border-width: 1px;
+  margin: 5px;
+  padding: 5px;
+	border-color: black;
+}
+

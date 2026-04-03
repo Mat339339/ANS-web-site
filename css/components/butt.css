@@ -1,0 +1,11 @@
+.butt{
+	background-color: #8080ff;
+	color: white;
+	font-family: arial;
+	font-size: 20px;
+}
+
+.butt:hover {
+	background-color: #0000E6;
+	font-size: 20px;
+}
